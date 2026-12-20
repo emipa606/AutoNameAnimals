@@ -7,11 +7,11 @@
   <name_on_hatch_label>Éclosion</name_on_hatch_label>
   <name_on_hatch_note>Nommer automatiquement les animaux à l'éclosion</name_on_hatch_note>
   <name_on_tame_label>Apprivoisement</name_on_tame_label>
-  <name_on_tame_note>Nommer automatiquement les animaux apprivoisés</name_on_tame_note>
+  <name_on_tame_note>Nommer automatiquement les animaux à l'apprivoisement</name_on_tame_note>
   <name_on_self_tame_label>Auto-apprivoisement</name_on_self_tame_label>
-  <name_on_self_tame_note>Nommer automatiquement les animaux auto-apprivoisés</name_on_self_tame_note>
+  <name_on_self_tame_note>Nommer automatiquement les animaux à l'auto-apprivoisement</name_on_self_tame_note>
   <name_on_wander_label>Arrivée</name_on_wander_label>
   <name_on_wander_note>Nommer automatiquement les animaux qui rejoignent la colonie d'eux-mêmes</name_on_wander_note>
-  <excluded_names_label>Noms exclus (séparés par une virgule)</excluded_names_label>
-  <excluded_names_note>Noms séparés par une virgule qui ne seront pas utilisés pour générer un nom</excluded_names_note>
+  <excluded_names_label>Noms exclus (séparés par des virgules)</excluded_names_label>
+  <excluded_names_note>Noms, séparés par des virgules, qui ne seront jamais donnés</excluded_names_note>
 </LanguageData>
